@@ -1,52 +1,635 @@
-<div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=28&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=Hey%2C+I'm+Shalu+Kumari+%F0%9F%91%8B;ECE+Student+%7C+Tech+Enthusiast;Exploring+Embedded+Systems;Creating.+Learning.+Innovating." />
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080b18">
+<title>Shalu Kumari | ECE Student & Creative Technologist</title>
+<meta name="description" content="Portfolio of Shalu Kumari — ECE student, Embedded Systems enthusiast, Arduino learner and creative designer.">
 
-### Electronics | Embedded Systems | Creative Design
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/shalu-kumari-58bbb23a9)
+<style>
+:root {
+  --bg: #080b18;
+  --surface: #11172a;
+  --text: #f5f7ff;
+  --muted: #9ba6bd;
+  --blue: #648cff;
+  --purple: #a47aff;
+  --border: rgba(255,255,255,.09);
+}
 
-</div>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
 
----
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'DM Sans', sans-serif;
+  line-height: 1.7;
+  overflow-x: hidden;
+}
 
-## `$ whoami`
+a {
+  color: inherit;
+  text-decoration: none;
+}
 
-I'm an Electronics and Communication Engineering student passionate about technology, electronics, and creative innovation.
+.container {
+  width: min(1100px, 90%);
+  margin: auto;
+}
 
-- 🎓 B.Tech ECE | 2024–2028
-- 🔌 Exploring Embedded Systems and Arduino
-- 💻 Interested in microcontrollers and circuit design
-- 🎨 Designing Head at Drishyam Magazine
-- 🚀 Campus Ambassador – IIT Delhi
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 100;
+  background: rgba(8,11,24,.85);
+  backdrop-filter: blur(18px);
+  border-bottom: 1px solid var(--border);
+}
 
-## `$ tech_stack`
+.nav-content {
+  min-height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=arduino,c,cpp,github,vscode&theme=dark" />
-</p>
+.logo {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+}
 
-## `$ experience`
+.logo span {
+  color: var(--blue);
+}
 
-| Role | Organisation |
-|---|---|
-| Embedded Systems & Arduino Intern | TechGlaz Labs |
-| Designing Head | Drishyam Magazine, GEC Banka |
-| Campus Ambassador | IIT Delhi |
+.nav-links {
+  display: flex;
+  gap: 28px;
+  align-items: center;
+}
 
-## `$ currently_learning`
+.nav-links a {
+  color: var(--muted);
+  font-size: 14px;
+  transition: .3s;
+}
 
-- Embedded Systems
-- Arduino Programming
-- Microcontroller Applications
-- Electronics & Circuit Design
+.nav-links a:hover {
+  color: var(--blue);
+}
 
----
+.menu-btn {
+  display: none;
+  color: white;
+  background: none;
+  border: 0;
+  font-size: 27px;
+  cursor: pointer;
+}
 
-<div align="center">
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  padding: 130px 0 80px;
+}
 
-### `Learning • Building • Growing`
+.glow {
+  position: absolute;
+  width: 400px;
+  height: 400px;
+  background: #6246ea;
+  opacity: .15;
+  filter: blur(130px);
+  border-radius: 50%;
+  right: -100px;
+  top: 100px;
+  pointer-events: none;
+}
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,100:0891B2&height=100&section=footer"/>
+.hero-content {
+  position: relative;
+  z-index: 2;
+}
 
-</div>
+.tag {
+  display: inline-block;
+  border: 1px solid rgba(100,140,255,.35);
+  color: #9db5ff;
+  background: rgba(100,140,255,.09);
+  border-radius: 30px;
+  padding: 8px 16px;
+  font-size: 13px;
+  margin-bottom: 24px;
+}
+
+.hero h1 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(43px, 7vw, 78px);
+  line-height: 1.1;
+  letter-spacing: -3px;
+  max-width: 850px;
+}
+
+.gradient {
+  background: linear-gradient(100deg, #76a0ff, #b18aff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.hero p {
+  color: var(--muted);
+  max-width: 650px;
+  margin: 25px 0 32px;
+  font-size: 17px;
+}
+
+.buttons {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 13px 23px;
+  border-radius: 9px;
+  font-weight: 600;
+  font-size: 14px;
+  transition: .3s;
+  display: inline-block;
+}
+
+.btn-primary {
+  background: linear-gradient(110deg, #587fff, #9369ed);
+  color: white;
+}
+
+.btn-outline {
+  border: 1px solid var(--border);
+  color: white;
+}
+
+.btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 30px rgba(100,120,255,.2);
+}
+
+.section {
+  padding: 100px 0;
+}
+
+.section-label {
+  color: var(--blue);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.section-title {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(30px, 4vw, 43px);
+  margin: 10px 0 35px;
+  letter-spacing: -1.5px;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1.3fr .7fr;
+  gap: 25px;
+}
+
+.card {
+  background: linear-gradient(145deg, #141b30, #0e1425);
+  border: 1px solid var(--border);
+  border-radius: 17px;
+  padding: 30px;
+  transition: .3s;
+}
+
+.card:hover {
+  border-color: rgba(100,140,255,.4);
+  transform: translateY(-5px);
+}
+
+.card p {
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.info-card h3 {
+  font-size: 16px;
+  margin-bottom: 12px;
+}
+
+.info-card p {
+  margin-bottom: 10px;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.skill-card h3 {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.skill-tags span {
+  background: rgba(100,140,255,.10);
+  color: #b5c5ff;
+  border: 1px solid rgba(100,140,255,.17);
+  border-radius: 7px;
+  padding: 7px 11px;
+  font-size: 12px;
+}
+
+.timeline {
+  border-left: 1px solid rgba(100,140,255,.4);
+  margin-left: 8px;
+  padding-left: 30px;
+  display: grid;
+  gap: 25px;
+}
+
+.timeline-card {
+  position: relative;
+}
+
+.timeline-card::before {
+  content: '';
+  position: absolute;
+  left: -37px;
+  top: 8px;
+  width: 13px;
+  height: 13px;
+  background: var(--blue);
+  border-radius: 50%;
+  box-shadow: 0 0 15px var(--blue);
+}
+
+.date {
+  color: #91aaff;
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.timeline-card h3 {
+  font-size: 19px;
+  margin-bottom: 5px;
+}
+
+.timeline-card p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.edu-card {
+  max-width: 700px;
+}
+
+.edu-card h3 {
+  font-size: 21px;
+  margin: 10px 0;
+}
+
+.contact-card {
+  text-align: center;
+  background:
+    radial-gradient(circle at 50% 0%, rgba(102,110,255,.17), transparent 65%),
+    var(--surface);
+}
+
+.contact-card p {
+  max-width: 550px;
+  margin: 0 auto 25px;
+  color: var(--muted);
+}
+
+.socials {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.socials a {
+  border: 1px solid var(--border);
+  padding: 10px 17px;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: .3s;
+}
+
+.socials a:hover {
+  border-color: var(--blue);
+  color: #a9bdff;
+}
+
+footer {
+  padding: 25px 0;
+  text-align: center;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(25px);
+  transition: opacity .7s ease, transform .7s ease;
+}
+
+.reveal.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media(max-width: 760px) {
+  .menu-btn { display: block; }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 76px;
+    left: 0;
+    width: 100%;
+    background: #101629;
+    flex-direction: column;
+    padding: 25px;
+    gap: 20px;
+  }
+
+  .nav-links.active { display: flex; }
+
+  .about-grid, .skills-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 { letter-spacing: -1.5px; }
+
+  .section { padding: 75px 0; }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <div class="container nav-content">
+    <a href="#home" class="logo">Shalu<span>.</span></a>
+
+    <button class="menu-btn" id="menuBtn"
+      aria-label="Toggle navigation" aria-expanded="false">☰</button>
+
+    <div class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="glow"></div>
+  <div class="container hero-content reveal">
+    <div class="tag">ECE STUDENT '28 · CREATIVE TECHNOLOGIST</div>
+
+    <h1>
+      Hi, I'm <span class="gradient">Shalu Kumari.</span><br>
+      Exploring Technology,<br>Creating Possibilities.
+    </h1>
+
+    <p>
+      An Electrical, Electronics and Communications Engineering student
+      passionate about Embedded Systems, Arduino, innovation and creative design.
+      I love learning, collaborating and turning ideas into meaningful experiences.
+    </p>
+
+    <div class="buttons">
+      <a href="#experience" class="btn btn-primary">Explore My Journey ↗</a>
+      <a href="#contact" class="btn btn-outline">Let's Connect</a>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+  <div class="container reveal">
+    <div class="section-label">Introduction</div>
+    <h2 class="section-title">About Me</h2>
+
+    <div class="about-grid">
+      <div class="card">
+        <p>
+          I'm Shalu Kumari, pursuing B.Tech in Electrical, Electronics
+          and Communications Engineering at Government Engineering College,
+          Banka.
+          <br><br>
+          My interests lie in the world of embedded technology, electronics
+          and practical innovation. I have explored Arduino Uno, circuit
+          design, sensor interfacing and basic hardware debugging through
+          hands-on internship experience.
+          <br><br>
+          Beyond technology, I enjoy creative design, visual storytelling
+          and working with teams to bring ideas to life.
+        </p>
+      </div>
+
+      <div class="card info-card">
+        <h3>✦ Quick Highlights</h3>
+        <p>🎓 ECE Undergraduate</p>
+        <p>🔌 Embedded Systems Learner</p>
+        <p>🚀 Campus Ambassador – IIT Delhi</p>
+        <p>🎨 Drishyam Magazine – Design Team</p>
+        <p>📍 Banka, Bihar, India</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="section" id="skills">
+  <div class="container reveal">
+    <div class="section-label">What I Explore</div>
+    <h2 class="section-title">Skills & Interests</h2>
+
+    <div class="skills-grid">
+      <div class="card skill-card">
+        <h3>⚡ Electronics</h3>
+        <div class="skill-tags">
+          <span>Embedded Systems</span>
+          <span>Arduino Uno</span>
+          <span>Microcontrollers</span>
+          <span>Circuit Design</span>
+          <span>Sensor Interfacing</span>
+          <span>Hardware Debugging</span>
+        </div>
+      </div>
+
+      <div class="card skill-card">
+        <h3>🎨 Creative Skills</h3>
+        <div class="skill-tags">
+          <span>Creative Design</span>
+          <span>Magazine Layouts</span>
+          <span>Poster Design</span>
+          <span>Visual Communication</span>
+        </div>
+      </div>
+
+      <div class="card skill-card">
+        <h3>🤝 Professional Skills</h3>
+        <div class="skill-tags">
+          <span>Team Management</span>
+          <span>Collaboration</span>
+          <span>Creativity</span>
+          <span>Problem Solving</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section class="section" id="experience">
+  <div class="container reveal">
+    <div class="section-label">My Journey</div>
+    <h2 class="section-title">Experience</h2>
+
+    <div class="timeline">
+      <div class="timeline-card">
+        <div class="date">DECEMBER 2025 – JANUARY 2026</div>
+        <h3>Embedded Systems & Arduino Uno Intern</h3>
+        <p>TechGlaz Labs · Bhagalpur, Bihar</p>
+        <p>
+          Completed hands-on offline internship training in Embedded Systems
+          and Arduino. Explored microcontroller programming, circuit design,
+          sensor interfacing and basic hardware debugging.
+        </p>
+      </div>
+
+      <div class="timeline-card">
+        <div class="date">JULY 2025 – PRESENT</div>
+        <h3>Design Team · Drishyam Magazine Cum Design Club</h3>
+        <p>Government Engineering College, Banka</p>
+        <p>
+          Contributed to magazine layouts, covers, posters, event banners
+          and social media creatives. Collaborated with writers and team
+          members to develop meaningful visual content.
+        </p>
+      </div>
+
+      <div class="timeline-card">
+        <div class="date">CAMPUS AMBASSADOR</div>
+        <h3>IIT Delhi</h3>
+        <p>Campus Ambassador</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section class="section" id="education">
+  <div class="container reveal">
+    <div class="section-label">Academic Background</div>
+    <h2 class="section-title">Education</h2>
+
+    <div class="card edu-card">
+      <div class="date">2024 – 2028</div>
+      <h3>Bachelor of Technology</h3>
+      <p>Electrical, Electronics and Communications Engineering</p>
+      <p>Government Engineering College, Banka</p>
+      <p>Bihar Engineering University, Patna</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section" id="contact">
+  <div class="container reveal">
+    <div class="card contact-card">
+      <div class="section-label">Get In Touch</div>
+      <h2 class="section-title">Let's Connect & Create!</h2>
+      <p>
+        I'm always interested in learning, exploring new opportunities
+        and connecting with people who share a passion for technology
+        and creativity.
+      </p>
+
+      <div class="socials">
+        <a href="mailto:shalukumari64889@gmail.com">✉ Email Me</a>
+        <a href="https://www.linkedin.com/in/shalu-kumari-58bbb23a9"
+           target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        <a href="https://github.com/shalukri03"
+           target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    © 2026 Shalu Kumari · Designed with creativity & curiosity.
+  </div>
+</footer>
+
+<script>
+const menuBtn = document.getElementById('menuBtn');
+const navLinks = document.getElementById('navLinks');
+
+menuBtn.addEventListener('click', () => {
+  const isOpen = navLinks.classList.toggle('active');
+  menuBtn.setAttribute('aria-expanded', isOpen);
+  menuBtn.textContent = isOpen ? '✕' : '☰';
+});
+
+document.querySelectorAll('.nav-links a').forEach(link => {
+  link.addEventListener('click', () => {
+    navLinks.classList.remove('active');
+    menuBtn.setAttribute('aria-expanded', 'false');
+    menuBtn.textContent = '☰';
+  });
+});
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('show');
+      observer.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12 });
+
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
